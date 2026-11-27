@@ -12,6 +12,7 @@ A utility that automates the creation of new shell scripts
  - Appends '.sh' if forgotten by the user while preventing the creation of files such as 'file.sh.sh'
  - Automatically opens the file using vim
  - Automatically makes the file executable using 'chmod u+x filename.sh
+
 ###2. 'runc'
 A tools to quickly compile, run and clean up C files 
 (coming soon)
