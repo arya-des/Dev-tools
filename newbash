@@ -1,0 +1,18 @@
+#!/bin/bash
+
+
+if [ -z "$1" ]; then
+	echo empty name
+elif [ -e "$1.sh" ] || [ -e "$1" ]; then
+	echo file already exists
+else
+	if [[ $1 == *.sh ]]; then
+		echo "#!/bin/bash" > $1
+		vim $1
+		chmod u+x $1
+	else
+		echo "#!/bin/bash" > $1.sh
+		vim $1.sh
+		chmod u+x $1.sh
+	fi
+fi

@@ -1,0 +1,9 @@
+#!/bin/bash
+
+if [[ $1 != *.c ]]; then
+	echo "Not a C file"
+else 
+	gcc $1 -o ${1%.*}
+	./${1%.*}
+	rm ${1%.*}
+fi
