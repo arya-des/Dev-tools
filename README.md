@@ -14,5 +14,8 @@ A utility that automates the creation of new shell scripts
  - Automatically makes the file executable using 'chmod u+x filename.sh
 
 ###2. 'exc'
-A tools to quickly compile, run and clean up C files 
-(coming soon)
+A tool to quickly compile, run and clean up C files 
+- **Usage** 'exc filename.c'
+- **What it does**
+ - Prevents the user from entering file names without the ".c" extension 
+ -compiles the C code using gcc, runs it and immediately deletes the compiled binary after the execution is over
