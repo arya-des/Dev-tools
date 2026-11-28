@@ -5,7 +5,7 @@ This repository contains custom CLI tools and automation scripts I use for my da
 
 ###1. 'newbash'
 A utility that automates the creation of new shell scripts 
-- **Usage** 'newbash <filename>'
+- **Usage** 'newbash filename'
 - **What it does** 
  - Checks if the file already exists to avoid overwriting while preventing the  creation of files without a name
  - Adds the '#!/bin/bash' shebang to the shell script
@@ -13,6 +13,6 @@ A utility that automates the creation of new shell scripts
  - Automatically opens the file using vim
  - Automatically makes the file executable using 'chmod u+x filename.sh
 
-###2. 'runc'
+###2. 'exc'
 A tools to quickly compile, run and clean up C files 
 (coming soon)
